@@ -1,0 +1,36 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"version\":1,\"hits\":[{\"imageId\":\"frameproof\",\"objectId\":\"sha256-9bba55603682a46d8a6abfcff0de32eb7f138dd677e4f0c989f5525f83b647d6\",\"kind\":\"chunk\",\"excerpt\":\"source: rules/names.md\\nlocator: lines 1-6\\n\\n# FP-NAME — portable delivery filename collision\\n\\nFrameProof is a proposed, explicitly conservative delivery contract, not an operating-system specification. A filename must be a nonempty, non-whitespace string representing a basename; slash, backslash, NUL, dot and dot-dot are invalid. The collision key is Unicode NFC after case folding an NFC-normalized filename. If two or more entries have one collision key, every such entry fails FP-NAME. Otherwise that entry passes. Check all entries together, not just adjacent rows. This detects a class of handoff collisions on differing systems; it does not certify every OS filename restriction.\\n\\nExample: Café.JPG and Café.jpg collide, even though their encoded bytes and capitalization differ. A single cover.jpg passes.\",\"start\":0,\"end\":818,\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-cd0743cb123fb68ffe30e1673ab758e76743f0d0abdb48d7702dcfe544c0c9df\",\"resultRoot\":\"sha256-d9e8595d1f376f1edef8b50c26eb2b0b894b898c125e2ed92170a89d3d9e4930\",\"receiptId\":\"qr_0d31ab1a5e5841afb72c7b41\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"frameproof\",\"receiptId\":\"qr_0d31ab1a5e5841afb72c7b41\",\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-cd0743cb123fb68ffe30e1673ab758e76743f0d0abdb48d7702dcfe544c0c9df\",\"resultRoot\":\"sha256-d9e8595d1f376f1edef8b50c26eb2b0b894b898c125e2ed92170a89d3d9e4930\",\"match\":\"all\"}]}"
+    }
+  ],
+  "structuredContent": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "frameproof",
+        "objectId": "sha256-9bba55603682a46d8a6abfcff0de32eb7f138dd677e4f0c989f5525f83b647d6",
+        "kind": "chunk",
+        "excerpt": "source: rules/names.md\nlocator: lines 1-6\n\n# FP-NAME — portable delivery filename collision\n\nFrameProof is a proposed, explicitly conservative delivery contract, not an operating-system specification. A filename must be a nonempty, non-whitespace string representing a basename; slash, backslash, NUL, dot and dot-dot are invalid. The collision key is Unicode NFC after case folding an NFC-normalized filename. If two or more entries have one collision key, every such entry fails FP-NAME. Otherwise that entry passes. Check all entries together, not just adjacent rows. This detects a class of handoff collisions on differing systems; it does not certify every OS filename restriction.\n\nExample: Café.JPG and Café.jpg collide, even though their encoded bytes and capitalization differ. A single cover.jpg passes.",
+        "start": 0,
+        "end": 818,
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-cd0743cb123fb68ffe30e1673ab758e76743f0d0abdb48d7702dcfe544c0c9df",
+        "resultRoot": "sha256-d9e8595d1f376f1edef8b50c26eb2b0b894b898c125e2ed92170a89d3d9e4930",
+        "receiptId": "qr_0d31ab1a5e5841afb72c7b41",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "frameproof",
+        "receiptId": "qr_0d31ab1a5e5841afb72c7b41",
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-cd0743cb123fb68ffe30e1673ab758e76743f0d0abdb48d7702dcfe544c0c9df",
+        "resultRoot": "sha256-d9e8595d1f376f1edef8b50c26eb2b0b894b898c125e2ed92170a89d3d9e4930",
+        "match": "all"
+      }
+    ]
+  }
+}

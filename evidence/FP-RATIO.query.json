@@ -1,0 +1,36 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"version\":1,\"hits\":[{\"imageId\":\"frameproof\",\"objectId\":\"sha256-07b0a0ac3f3cedc98011ab415c2a5d8e9f960d48b2969b04b45d7cf2c2833093\",\"kind\":\"chunk\",\"excerpt\":\"source: rules/ratio.md\\nlocator: lines 1-6\\n\\n# FP-RATIO — exact crop aspect deviation\\n\\nFor displayed positive pixel width W and height H, and target positive integer ratio A:B, compute the relative error in parts per million as abs(W*B - H*A) * 1000000 / (H*A). The allowed tolerance is a profile integer between zero and 100000 ppm inclusive. If dimension metadata is invalid return INVALID. Compare exactly as rational numbers, not rounded decimal strings. The check passes only if the error is at or below tolerance. This is a chosen delivery contract, not a universal photography quality rule. Minimum dimensions are checked separately; matching the ratio alone does not establish sufficient resolution.\\n\\nExample: 1800 by 1200 exactly matches 3:2. 1502 by 1000 differs from 3:2 by 4,000/3 ppm, so fails a 1000 ppm tolerance. 1503 by 1000 differs by 2000 ppm, so passes with a 2000 ppm tolerance.\",\"start\":0,\"end\":899,\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-0d331b1d79f8da0e0336b3e2341ac6043cc160cc7783e264a96f373d933afcc8\",\"resultRoot\":\"sha256-b37eab32e2f6f8927e50fc45278e9292052d8061dac1347da1c1d2f75110e7f6\",\"receiptId\":\"qr_ccc97fa859e6497e9aee5d57\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"frameproof\",\"receiptId\":\"qr_ccc97fa859e6497e9aee5d57\",\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-0d331b1d79f8da0e0336b3e2341ac6043cc160cc7783e264a96f373d933afcc8\",\"resultRoot\":\"sha256-b37eab32e2f6f8927e50fc45278e9292052d8061dac1347da1c1d2f75110e7f6\",\"match\":\"all\"}]}"
+    }
+  ],
+  "structuredContent": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "frameproof",
+        "objectId": "sha256-07b0a0ac3f3cedc98011ab415c2a5d8e9f960d48b2969b04b45d7cf2c2833093",
+        "kind": "chunk",
+        "excerpt": "source: rules/ratio.md\nlocator: lines 1-6\n\n# FP-RATIO — exact crop aspect deviation\n\nFor displayed positive pixel width W and height H, and target positive integer ratio A:B, compute the relative error in parts per million as abs(W*B - H*A) * 1000000 / (H*A). The allowed tolerance is a profile integer between zero and 100000 ppm inclusive. If dimension metadata is invalid return INVALID. Compare exactly as rational numbers, not rounded decimal strings. The check passes only if the error is at or below tolerance. This is a chosen delivery contract, not a universal photography quality rule. Minimum dimensions are checked separately; matching the ratio alone does not establish sufficient resolution.\n\nExample: 1800 by 1200 exactly matches 3:2. 1502 by 1000 differs from 3:2 by 4,000/3 ppm, so fails a 1000 ppm tolerance. 1503 by 1000 differs by 2000 ppm, so passes with a 2000 ppm tolerance.",
+        "start": 0,
+        "end": 899,
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-0d331b1d79f8da0e0336b3e2341ac6043cc160cc7783e264a96f373d933afcc8",
+        "resultRoot": "sha256-b37eab32e2f6f8927e50fc45278e9292052d8061dac1347da1c1d2f75110e7f6",
+        "receiptId": "qr_ccc97fa859e6497e9aee5d57",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "frameproof",
+        "receiptId": "qr_ccc97fa859e6497e9aee5d57",
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-0d331b1d79f8da0e0336b3e2341ac6043cc160cc7783e264a96f373d933afcc8",
+        "resultRoot": "sha256-b37eab32e2f6f8927e50fc45278e9292052d8061dac1347da1c1d2f75110e7f6",
+        "match": "all"
+      }
+    ]
+  }
+}

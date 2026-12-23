@@ -1,0 +1,26 @@
+{
+  "sha256": "11530b2455022458eac5bb5743bda8c0f93199da03a2d233e7a42ada913b9b4b",
+  "queries": {
+    "FP-NAME": {
+      "query": "portable delivery filename collision",
+      "receipt_id": "qr_0d31ab1a5e5841afb72c7b41",
+      "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+      "top_hit": "source: rules/names.md\nlocator: lines 1-6\n\n# FP-NAME — portable delivery filename collision\n\nFrameProof is a proposed, explicitly conservative delivery contract, not an operating-system specification. A filename must be a nonempty, non-whitespace string representing a basename; slash, backslash, NUL, dot and dot-dot are invalid. The collision key is Unicode NFC after case folding an NFC-normalized filename. If two or more entries have one collision key, every such entry fails FP-NAME. Otherwise that entry passes. Check all entries together, not just adjacent rows. This detects a class of handoff collisions on differing systems; it does not certify every OS filename restriction.\n\nExample: Café.JPG and Café.jpg collide, even though their encoded bytes and capitalization differ. A single cover.jpg passes.",
+      "receipt_verified": true
+    },
+    "FP-ORIENT-SIZE": {
+      "query": "orientation-aware minimum pixel dimensions",
+      "receipt_id": "qr_00ffededc44d46afbde2afc3",
+      "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+      "top_hit": "source: rules/orientation.md\nlocator: lines 1-6\n\n# FP-ORIENT-SIZE — orientation-aware minimum pixel dimensions\n\nFrameProof manifest width and height are stored pixel dimensions, not necessarily upright dimensions. Both must be positive integers. The declared orientation is an integer from one through eight using the EXIF orientation convention. Orientations five, six, seven and eight exchange width and height; one through four preserve the dimensions. This concerns sizes only, not mirroring or rendering. If inputs are missing or invalid, return INVALID rather than guessing orientation. Both upright width and upright height must meet the chosen profile's inclusive minimums, or return FAIL.\n\nExample: stored 1200 by 1800 pixels, orientation six, gives displayed 1800 by 1200. For a profile minimum of 1800 by 1200 this passes. The same stored size with orientation one fails. The metadata is supplied in a manifest; actual file headers and image content are not inspected.",
+      "receipt_verified": true
+    },
+    "FP-RATIO": {
+      "query": "exact crop aspect deviation",
+      "receipt_id": "qr_ccc97fa859e6497e9aee5d57",
+      "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+      "top_hit": "source: rules/ratio.md\nlocator: lines 1-6\n\n# FP-RATIO — exact crop aspect deviation\n\nFor displayed positive pixel width W and height H, and target positive integer ratio A:B, compute the relative error in parts per million as abs(W*B - H*A) * 1000000 / (H*A). The allowed tolerance is a profile integer between zero and 100000 ppm inclusive. If dimension metadata is invalid return INVALID. Compare exactly as rational numbers, not rounded decimal strings. The check passes only if the error is at or below tolerance. This is a chosen delivery contract, not a universal photography quality rule. Minimum dimensions are checked separately; matching the ratio alone does not establish sufficient resolution.\n\nExample: 1800 by 1200 exactly matches 3:2. 1502 by 1000 differs from 3:2 by 4,000/3 ppm, so fails a 1000 ppm tolerance. 1503 by 1000 differs by 2000 ppm, so passes with a 2000 ppm tolerance.",
+      "receipt_verified": true
+    }
+  }
+}

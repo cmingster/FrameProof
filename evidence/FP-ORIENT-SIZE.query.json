@@ -1,0 +1,36 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"version\":1,\"hits\":[{\"imageId\":\"frameproof\",\"objectId\":\"sha256-5013a58c107bed7a488b31c9f92810b441c9805ee3fe3bec39e034791f2a5505\",\"kind\":\"chunk\",\"excerpt\":\"source: rules/orientation.md\\nlocator: lines 1-6\\n\\n# FP-ORIENT-SIZE — orientation-aware minimum pixel dimensions\\n\\nFrameProof manifest width and height are stored pixel dimensions, not necessarily upright dimensions. Both must be positive integers. The declared orientation is an integer from one through eight using the EXIF orientation convention. Orientations five, six, seven and eight exchange width and height; one through four preserve the dimensions. This concerns sizes only, not mirroring or rendering. If inputs are missing or invalid, return INVALID rather than guessing orientation. Both upright width and upright height must meet the chosen profile's inclusive minimums, or return FAIL.\\n\\nExample: stored 1200 by 1800 pixels, orientation six, gives displayed 1800 by 1200. For a profile minimum of 1800 by 1200 this passes. The same stored size with orientation one fails. The metadata is supplied in a manifest; actual file headers and image content are not inspected.\",\"start\":0,\"end\":981,\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-d8855b6fcca85ea553bfc1f03986ccee0032268df9ea137f78bb91b90f2ba2c4\",\"resultRoot\":\"sha256-27222c7e7324adabda34f0a8efd26d923b9a4435994e83d80d8e5bf49f629cc8\",\"receiptId\":\"qr_00ffededc44d46afbde2afc3\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"frameproof\",\"receiptId\":\"qr_00ffededc44d46afbde2afc3\",\"stateRoot\":\"sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9\",\"planRoot\":\"sha256-d8855b6fcca85ea553bfc1f03986ccee0032268df9ea137f78bb91b90f2ba2c4\",\"resultRoot\":\"sha256-27222c7e7324adabda34f0a8efd26d923b9a4435994e83d80d8e5bf49f629cc8\",\"match\":\"all\"}]}"
+    }
+  ],
+  "structuredContent": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "frameproof",
+        "objectId": "sha256-5013a58c107bed7a488b31c9f92810b441c9805ee3fe3bec39e034791f2a5505",
+        "kind": "chunk",
+        "excerpt": "source: rules/orientation.md\nlocator: lines 1-6\n\n# FP-ORIENT-SIZE — orientation-aware minimum pixel dimensions\n\nFrameProof manifest width and height are stored pixel dimensions, not necessarily upright dimensions. Both must be positive integers. The declared orientation is an integer from one through eight using the EXIF orientation convention. Orientations five, six, seven and eight exchange width and height; one through four preserve the dimensions. This concerns sizes only, not mirroring or rendering. If inputs are missing or invalid, return INVALID rather than guessing orientation. Both upright width and upright height must meet the chosen profile's inclusive minimums, or return FAIL.\n\nExample: stored 1200 by 1800 pixels, orientation six, gives displayed 1800 by 1200. For a profile minimum of 1800 by 1200 this passes. The same stored size with orientation one fails. The metadata is supplied in a manifest; actual file headers and image content are not inspected.",
+        "start": 0,
+        "end": 981,
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-d8855b6fcca85ea553bfc1f03986ccee0032268df9ea137f78bb91b90f2ba2c4",
+        "resultRoot": "sha256-27222c7e7324adabda34f0a8efd26d923b9a4435994e83d80d8e5bf49f629cc8",
+        "receiptId": "qr_00ffededc44d46afbde2afc3",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "frameproof",
+        "receiptId": "qr_00ffededc44d46afbde2afc3",
+        "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9",
+        "planRoot": "sha256-d8855b6fcca85ea553bfc1f03986ccee0032268df9ea137f78bb91b90f2ba2c4",
+        "resultRoot": "sha256-27222c7e7324adabda34f0a8efd26d923b9a4435994e83d80d8e5bf49f629cc8",
+        "match": "all"
+      }
+    ]
+  }
+}

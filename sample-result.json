@@ -1,0 +1,90 @@
+{
+  "ready": false,
+  "deliverables": [
+    {
+      "index": 0,
+      "filename": "cover.jpg",
+      "display_dimensions": [
+        1500,
+        1000
+      ],
+      "ratio_error_ppm": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "checks": {
+        "FP-NAME": "PASS",
+        "FP-ORIENT-SIZE": "PASS",
+        "FP-RATIO": "PASS"
+      }
+    },
+    {
+      "index": 1,
+      "filename": "small.jpg",
+      "display_dimensions": [
+        900,
+        600
+      ],
+      "ratio_error_ppm": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "checks": {
+        "FP-NAME": "PASS",
+        "FP-ORIENT-SIZE": "FAIL",
+        "FP-RATIO": "PASS"
+      }
+    },
+    {
+      "index": 2,
+      "filename": "square.jpg",
+      "display_dimensions": [
+        1500,
+        1500
+      ],
+      "ratio_error_ppm": {
+        "numerator": 1000000,
+        "denominator": 3
+      },
+      "checks": {
+        "FP-NAME": "PASS",
+        "FP-ORIENT-SIZE": "PASS",
+        "FP-RATIO": "FAIL"
+      }
+    },
+    {
+      "index": 3,
+      "filename": "Café.JPG",
+      "display_dimensions": [
+        1500,
+        1000
+      ],
+      "ratio_error_ppm": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "checks": {
+        "FP-NAME": "FAIL",
+        "FP-ORIENT-SIZE": "PASS",
+        "FP-RATIO": "PASS"
+      }
+    },
+    {
+      "index": 4,
+      "filename": "Café.jpg",
+      "display_dimensions": [
+        1500,
+        1000
+      ],
+      "ratio_error_ppm": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "checks": {
+        "FP-NAME": "FAIL",
+        "FP-ORIENT-SIZE": "PASS",
+        "FP-RATIO": "PASS"
+      }
+    }
+  ]
+}

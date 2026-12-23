@@ -1,0 +1,182 @@
+{
+  "preflight": {
+    "ready": false,
+    "deliverables": [
+      {
+        "index": 0,
+        "filename": "cover.jpg",
+        "display_dimensions": [
+          1500,
+          1000
+        ],
+        "ratio_error_ppm": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "checks": {
+          "FP-NAME": {
+            "decision": "PASS",
+            "rule_receipt": "FP-NAME.receipt.json"
+          },
+          "FP-ORIENT-SIZE": {
+            "decision": "PASS",
+            "rule_receipt": "FP-ORIENT-SIZE.receipt.json"
+          },
+          "FP-RATIO": {
+            "decision": "PASS",
+            "rule_receipt": "FP-RATIO.receipt.json"
+          }
+        }
+      },
+      {
+        "index": 1,
+        "filename": "small.jpg",
+        "display_dimensions": [
+          900,
+          600
+        ],
+        "ratio_error_ppm": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "checks": {
+          "FP-NAME": {
+            "decision": "PASS",
+            "rule_receipt": "FP-NAME.receipt.json"
+          },
+          "FP-ORIENT-SIZE": {
+            "decision": "FAIL",
+            "rule_receipt": "FP-ORIENT-SIZE.receipt.json"
+          },
+          "FP-RATIO": {
+            "decision": "PASS",
+            "rule_receipt": "FP-RATIO.receipt.json"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "filename": "square.jpg",
+        "display_dimensions": [
+          1500,
+          1500
+        ],
+        "ratio_error_ppm": {
+          "numerator": 1000000,
+          "denominator": 3
+        },
+        "checks": {
+          "FP-NAME": {
+            "decision": "PASS",
+            "rule_receipt": "FP-NAME.receipt.json"
+          },
+          "FP-ORIENT-SIZE": {
+            "decision": "PASS",
+            "rule_receipt": "FP-ORIENT-SIZE.receipt.json"
+          },
+          "FP-RATIO": {
+            "decision": "FAIL",
+            "rule_receipt": "FP-RATIO.receipt.json"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "filename": "Café.JPG",
+        "display_dimensions": [
+          1500,
+          1000
+        ],
+        "ratio_error_ppm": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "checks": {
+          "FP-NAME": {
+            "decision": "FAIL",
+            "rule_receipt": "FP-NAME.receipt.json"
+          },
+          "FP-ORIENT-SIZE": {
+            "decision": "PASS",
+            "rule_receipt": "FP-ORIENT-SIZE.receipt.json"
+          },
+          "FP-RATIO": {
+            "decision": "PASS",
+            "rule_receipt": "FP-RATIO.receipt.json"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "filename": "Café.jpg",
+        "display_dimensions": [
+          1500,
+          1000
+        ],
+        "ratio_error_ppm": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "checks": {
+          "FP-NAME": {
+            "decision": "FAIL",
+            "rule_receipt": "FP-NAME.receipt.json"
+          },
+          "FP-ORIENT-SIZE": {
+            "decision": "PASS",
+            "rule_receipt": "FP-ORIENT-SIZE.receipt.json"
+          },
+          "FP-RATIO": {
+            "decision": "PASS",
+            "rule_receipt": "FP-RATIO.receipt.json"
+          }
+        }
+      }
+    ]
+  },
+  "rule_receipts": {
+    "FP-NAME": {
+      "receipt": "FP-NAME.receipt.json",
+      "receiptId": "qr_0d31ab1a5e5841afb72c7b41",
+      "rule_source": "rules/names.md",
+      "rule_object_id": "sha256-9bba55603682a46d8a6abfcff0de32eb7f138dd677e4f0c989f5525f83b647d6",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-64d9f6df781dfc4fa337a26be0d60b72a0432bcd03152148d351603e06a40b9c",
+        "pack": {
+          "byteSha256": "11530b2455022458eac5bb5743bda8c0f93199da03a2d233e7a42ada913b9b4b",
+          "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9"
+        }
+      }
+    },
+    "FP-ORIENT-SIZE": {
+      "receipt": "FP-ORIENT-SIZE.receipt.json",
+      "receiptId": "qr_00ffededc44d46afbde2afc3",
+      "rule_source": "rules/orientation.md",
+      "rule_object_id": "sha256-5013a58c107bed7a488b31c9f92810b441c9805ee3fe3bec39e034791f2a5505",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-6c53c894f24af5c7c6f3d4055ee28eb20c63a992bb4ac8be1622d020b99ce6ba",
+        "pack": {
+          "byteSha256": "11530b2455022458eac5bb5743bda8c0f93199da03a2d233e7a42ada913b9b4b",
+          "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9"
+        }
+      }
+    },
+    "FP-RATIO": {
+      "receipt": "FP-RATIO.receipt.json",
+      "receiptId": "qr_ccc97fa859e6497e9aee5d57",
+      "rule_source": "rules/ratio.md",
+      "rule_object_id": "sha256-07b0a0ac3f3cedc98011ab415c2a5d8e9f960d48b2969b04b45d7cf2c2833093",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-90484e9a85c5f7cd259623e38d4ac94233da996cc7b4a3cb059059a36e5fc332",
+        "pack": {
+          "byteSha256": "11530b2455022458eac5bb5743bda8c0f93199da03a2d233e7a42ada913b9b4b",
+          "stateRoot": "sha256-911000a97d76e9b90b0550a886342dfc01613f5c36e8cbb7656cb61e600283d9"
+        }
+      }
+    }
+  },
+  "limitation": "The receipt verifies retrieval of rule text, not image metadata or correctness of the Python decision."
+}
