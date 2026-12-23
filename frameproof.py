@@ -7,6 +7,24 @@ import sys
 import unicodedata
 
 
+def load_manifest(path):
+    """Refuse ambiguous or nonstandard JSON before making a QA decision."""
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f'duplicate JSON member: {key!r}')
+            result[key] = value
+        return result
+
+    def reject_constant(value):
+        raise ValueError(f'non-JSON numeric constant: {value}')
+
+    return json.loads(Path(path).read_text(encoding='utf-8'),
+                      object_pairs_hook=unique_keys,
+                      parse_constant=reject_constant)
+
+
 def positive_int(value):
     return type(value) is int and value > 0
 
@@ -66,7 +84,7 @@ def main(argv):
         print('usage: python frameproof.py manifest.json', file=sys.stderr)
         return 2
     try:
-        result = validate(json.loads(Path(argv[1]).read_text(encoding='utf-8')))
+        result = validate(load_manifest(argv[1]))
     except (ValueError, OSError) as exc:
         print(f'invalid manifest: {exc}', file=sys.stderr)
         return 2

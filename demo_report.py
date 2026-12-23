@@ -4,9 +4,10 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import os
-from frameproof import validate
+from frameproof import load_manifest, validate
 from verify_pack import QUERIES
 
 RULE_SOURCES = {
@@ -25,7 +26,11 @@ def main():
     cli = args.checkout.resolve() / 'packages/cli/bin/knolo.mjs'
     evidence = args.evidence.resolve()
     image = evidence / 'pack/files.v5'
-    result = validate(json.loads(args.manifest.read_text(encoding='utf-8')))
+    try:
+        result = validate(load_manifest(args.manifest))
+    except (ValueError, OSError) as exc:
+        print(f'invalid manifest: {exc}', file=sys.stderr)
+        return 2
     summary = json.loads((evidence / 'summary.json').read_text(encoding='utf-8'))
     image_digest = hashlib.sha256(image.read_bytes()).hexdigest()
     if image_digest != summary['sha256']:
@@ -75,4 +80,4 @@ def main():
     print(json.dumps({'preflight': result, 'rule_receipts': bindings, 'limitation': 'The receipt verifies retrieval of rule text, not image metadata or correctness of the Python decision.'}, indent=2, ensure_ascii=False))
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

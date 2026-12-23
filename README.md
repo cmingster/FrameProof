@@ -15,7 +15,9 @@ python -m unittest discover -s tests -v
 python frameproof.py manifest.example.json
 ```
 
-Exit codes: 0 ready, 1 valid manifest with failed checks, 2 malformed manifest / bad input. `sample-result.json` is the actual sample run; `demo-report.json` pairs these decisions with rule receipts. The nine pure-Python tests include parameterized EXIF orientations, Unicode collisions, tolerance boundaries, and invalid inputs. Four additional optional integration tests use the actual pinned local Knolo runtime and pack. The full 13-test run passed (`tests-v3.log`). The sample report's four failed checks are intentional, not failed tests.
+Exit codes: 0 ready, 1 valid manifest with failed checks, 2 malformed manifest / bad input. `sample-result.json` is the actual sample run; `demo-report.json` pairs these decisions with rule receipts. The nine pure-Python tests include parameterized EXIF orientations, Unicode collisions, tolerance boundaries, and invalid inputs. Four additional optional integration tests use the actual pinned local Knolo runtime and pack. Five additional manifest parser regression tests demonstrate strict JSON validation before either entry point can emit a decision or read receipt evidence. The full 18-test run passed (`tests-v4.log`; `tests-v3.log` records the previous 13-test version). The sample report's four failed checks are intentional, not failed tests.
+
+Both manifest entry points reject duplicate JSON object keys at any depth (including escaped equivalents) and nonstandard JSON numeric constants. For example, a manifest with a conflicting minimum width of 2000 and 1500 previously allowed the last value to win; it is now rejected with exit code 2 and no machine-readable decision. Valid JSON and the existing synthetic demo report are unchanged.
 
 ## Actual Knolo workflow
 

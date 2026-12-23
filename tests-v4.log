@@ -1,0 +1,23 @@
+test_correct_label_but_wrong_returned_chunk_rejected (test_demo_report.ReceiptBindingTests.test_correct_label_but_wrong_returned_chunk_rejected) ... ok
+test_correct_receipts_replayed_and_bound (test_demo_report.ReceiptBindingTests.test_correct_receipts_replayed_and_bound) ... ok
+test_summary_query_cannot_relabel_rule (test_demo_report.ReceiptBindingTests.test_summary_query_cannot_relabel_rule) ... ok
+test_swapped_valid_receipts_and_summary_rejected (test_demo_report.ReceiptBindingTests.test_swapped_valid_receipts_and_summary_rejected) ... ok
+test_casefold_expands (test_frameproof.Tests.test_casefold_expands) ... ok
+test_exact_ratio_and_minimum (test_frameproof.Tests.test_exact_ratio_and_minimum) ... ok
+test_exact_tolerance_boundary (test_frameproof.Tests.test_exact_tolerance_boundary) ... ok
+test_invalid_dimensions (test_frameproof.Tests.test_invalid_dimensions) ... ok
+test_invalid_filenames (test_frameproof.Tests.test_invalid_filenames) ... ok
+test_invalid_profile_and_empty (test_frameproof.Tests.test_invalid_profile_and_empty) ... ok
+test_minimum_distinct_from_ratio (test_frameproof.Tests.test_minimum_distinct_from_ratio) ... ok
+test_orientation (test_frameproof.Tests.test_orientation) ... ok
+test_unicode_collision_nonadjacent (test_frameproof.Tests.test_unicode_collision_nonadjacent) ... ok
+test_conflicting_policy_rejected_before_demo_retrieval (test_manifest.ManifestTests.test_conflicting_policy_rejected_before_demo_retrieval) ... ok
+test_conflicting_policy_rejected_by_checker (test_manifest.ManifestTests.test_conflicting_policy_rejected_by_checker) ... ok
+test_nested_duplicate_including_escaped_key (test_manifest.ManifestTests.test_nested_duplicate_including_escaped_key) ... ok
+test_non_json_constants (test_manifest.ManifestTests.test_non_json_constants) ... ok
+test_valid_json_manifest_unchanged (test_manifest.ManifestTests.test_valid_json_manifest_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 4.286s
+
+OK
